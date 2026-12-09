@@ -1,0 +1,38 @@
+{
+  "name": "engibuddy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiBuddy - Your Engineering Study Buddy (SPPU & Engineering Learning Platform)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test:security": "node --import ./tests/register-paths.mjs --test tests/security.test.ts",
+    "test:ai": "node --import ./tests/register-paths.mjs --test tests/ai-engine.test.ts",
+    "backup:db": "node scripts/backup-local-db.mjs",
+    "train:ai": "node scripts/train-ai-knowledge.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.4",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "qrcode": "^1.5.4",
+    "razorpay": "^2.9.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  }
+}
